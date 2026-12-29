@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/iron_moon_8207), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [A Break in the Cold](./practice/python/a-break-in-the-cold) | Python | Easy | 2026-12-29 |
 | [Both Sides of the Dock](./practice/python/both-sides-of-the-dock) | Python | Easy | 2026-12-29 |
 
 <!-- datadriven:index:end -->
