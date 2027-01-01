@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/iron_moon_8207), committed
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
 | [Where the Week Begins](./practice/python/where-the-week-begins) | Python | Hard | 2027-01-01 |
 | [A Break in the Cold](./practice/python/a-break-in-the-cold) | Python | Easy | 2026-12-29 |
 | [Both Sides of the Dock](./practice/python/both-sides-of-the-dock) | Python | Easy | 2026-12-29 |
